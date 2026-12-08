@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Інтерактивна хронологія розвитку штучного інтелекту українською — від математичної моделі нейрона до мультимодальних моделей.">
+<meta name="theme-color" content="#f7f5ef">
+<title>Інтерактивна історія розвитку ШІ</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./events.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#timeline">Перейти до хронології</a>
+<header class="masthead wrap"><a class="brand" href="#top">ІСТОРІЯ <span>ШІ</span></a><nav aria-label="Розділи сайту"><a href="#timeline">Хронологія</a> <a href="#about">Про проєкт</a></nav></header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div class="intro">
+      <h1 id="title">Інтерактивна історія<br> розвитку <em>ШІ</em></h1>
+      <p>Як ідея штучного нейрона виросла в технологію, що розпізнає зображення, пише тексти й веде розмову. Історія в подіях, які змінили напрям досліджень.</p>
+      <a class="start" id="start" href="#timeline">Відкрити хронологію <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="cover">
+      <div class="cover-art"><canvas id="cover-art" width="900" height="900" role="img" aria-label="Кілька шарів точок, з’єднаних тонкими лініями"></canvas></div>
+      <figcaption>Умовне зображення зв’язків між шарами нейромережі</figcaption>
+    </figure>
+  </section>
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="section-heading"><h2 id="timeline-title">Хронологія</h2><p id="range"></p></div>
+    <nav id="era-nav" aria-label="Перейти до епохи"></nav>
+    <noscript><p>Для інтерактивної хронології увімкніть JavaScript.</p></noscript>
+    <div id="eras"></div>
+  </section>
+</main>
+<footer id="about"><div class="wrap">
+<h2>Про проєкт</h2>
+<p>Добірка ключових подій в історії штучного інтелекту українською. Першоджерела й архівні матеріали доступні в розгорнутих картках.</p>
+<p><a href="https://github.com/lotoslena-maker/AI_history">Код на GitHub</a></p>
+</div></footer>
+</body>
+</html>
